@@ -1,0 +1,228 @@
+/* Hero Section */
+.news-hero {
+  position: relative;
+  width: 100%;
+  height: 450px; /* Sesuaikan tinggi */
+  background-image: url('./../../public/assets/images/news_banner_3.jpg'); /* Pastikan path benar */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.news-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right bottom,
+    rgba(120, 124, 254, 0.7),  /* #787cfe */
+    rgba(104, 108, 235, 0.7),  /* #686ceb */
+    rgba(88, 93, 217, 0.7),    /* #585dd9 */
+    rgba(71, 78, 199, 0.7),    /* #474ec7 */
+    rgba(53, 64, 181, 0.7),    /* #3540b5 */
+    rgba(47, 54, 162, 0.7),    /* #2f36a2 */
+    rgba(40, 45, 143, 0.7),    /* #282d8f */
+    rgba(33, 36, 125, 0.7),    /* #21247d */
+    rgba(34, 29, 102, 0.7),    /* #221d66 */
+    rgba(32, 23, 81, 0.7),     /* #201751 */
+    rgba(27, 18, 60, 0.7),     /* #1b123c */
+    rgba(22, 11, 41, 0.7)      /* #160b29 */
+  );
+}
+
+.news-overlay {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+  max-width: 80%;
+}
+
+.news-title-page {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.news-subtitle-page {
+  font-size: 18px;
+  color: white;
+}
+
+.news-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .search-bar {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    color: #495057;
+    height: calc(1.5em + 0.75rem + 2px);
+  }
+  
+  .news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+  
+  .news-item {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    text-decoration: none;
+    color: black;
+    transition: transform 0.3s ease-in-out; /* Menambahkan transisi untuk animasi zoom */
+  }
+  
+  .news-item:hover {
+    transform: scale(1.05); /* Zoom in saat hover */
+  }
+  
+  .news-image-list {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    background-color: #ddd;
+    border-radius: none;
+  }
+  
+  .news-list-text {
+    margin-top: 10px;
+  }
+  
+  .news-list-text h2 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #787CFE;
+  }
+  
+  .news-list-text h3 {
+    margin-top: 8px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  
+  .news-list-text p {
+    font-size: 15px;
+    margin-top: 10px;
+  }
+  
+  .read-more-link {
+    font-size: 15px;
+    color: #d0d0d0;
+  }
+  
+  /* Pagination Container */
+.pagination-container-news {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px auto;
+  padding: 8px 15px;
+  /* background: #fff; */
+  /* border-radius: 8px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px; */
+  max-width: 320px;
+}
+
+/* Pagination Buttons */
+.pagination-button-news {
+  border: none;
+  background: transparent;
+  padding: 8px 12px;
+  margin: 3px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Hover & Active */
+.pagination-button-news:hover {
+  background: #e0e0e0;
+}
+
+.pagination-button-news.active {
+  background: #787cfe;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Disabled Buttons */
+.pagination-button-news:disabled {
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Ukuran default (desktop) */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 0 10px;
+}
+
+/* 1200px ke atas */
+@media (min-width: 1200px) {
+  .news-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 992px - 1199.98px */
+@media (max-width: 1199.98px) {
+  .news-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 768px - 991.98px */
+@media (max-width: 991.98px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 576px - 767.98px */
+@media (max-width: 767.98px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 390px - 575.98px */
+@media (max-width: 575.98px) {
+  .news-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .news-container {
+    padding: 10px;
+  }
+}
+
+/* 390px ke atas (umumnya tidak perlu diatur terpisah kecuali ada kebutuhan khusus) */
+@media (min-width: 390px) {
+  .news-grid {
+    gap: 20px;
+  }
+}
+
+  

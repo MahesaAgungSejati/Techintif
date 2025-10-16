@@ -1,0 +1,58 @@
+.chat-popup-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 1000;
+  }
+  
+  .chat-message {
+    background: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+  }
+  
+  .chat-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: #6a0dad;
+    /* background-color: #f0f0f0; */
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+  
+  .close-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .chat-popup {
+    width: 60px;
+    height: 60px;
+    background-color: #6a0dad;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+  }
+  
+  .chat-popup:hover {
+    background-color: #5a0bb5;
+    color: white;
+    transform: scale(1.1);
+  }
+  
